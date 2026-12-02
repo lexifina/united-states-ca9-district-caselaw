@@ -1,6 +1,6 @@
 # US case law: The federal district courts of the Ninth Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Ninth Circuit, United States, which global-law reads at `united-states/ca9-district/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Ninth Circuit, United States, which global-law reads at `united-states/federal/ca9-district/caselaw/`.
 
 Every published opinion of the federal district courts of the Ninth Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 41,844 decisions from 1808-01-11 to the end of the source (F. Supp., F. Supp. 2d, F., F. Supp. 3d, F.R.D., F.2d, F. Cas., Alaska, B.R., D. Haw., N. Mar. I. Commw., Alaska Fed. and 3 more).
